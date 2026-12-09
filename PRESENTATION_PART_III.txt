@@ -1,0 +1,33 @@
+PROJECT 4 PART III — ONE-MINUTE WALKTHROUGH / DEMONSTRATION NOTES
+
+The project retains the original subway station, train, rock, bench, damaged wall,
+Stage II station sign, trash can and ticket machine. Part III adds three new objects.
+
+AUTOMATIC CAMERA TOUR (60 seconds)
+The camera interpolates continuously between these views:
+0 seconds: whole station overview.
+8 seconds: original train and rock view.
+16 seconds: bench and damaged wall view.
+24 seconds: route map board view.
+33 seconds: platform clock view.
+42 seconds: emergency call pillar view.
+51 seconds: wide view showing the train animation.
+60 seconds: final overview; the train stops.
+The tour starts the train and sound automatically. Demonstrate A start/pause
+and B restoration separately in the live presentation.
+
+LIVE FINAL DEMONSTRATION CHECKLIST
+- Identify the route map board, platform clock and emergency call pillar.
+- Explain the map, clock-face and brushed-metal textures.
+- Show the enhanced directional lighting and soft shadows.
+- Press A to start the train and hear its sound effect.
+- Press A again to stop/pause the train.
+- Move the camera, then press B to restore the original view and train position.
+- Play the recorded one-minute video.
+- Discuss challenges: integrating new geometry into the existing layout, generating
+  textures without external image files, ensuring sound starts only after user
+  interaction, and resetting both camera and train consistently.
+
+The in-browser recorder captures the WebGL canvas and, when the browser supports
+the combined media stream, the synthesized train audio. It does not record a
+microphone narration. Speak live or add narration separately if desired.

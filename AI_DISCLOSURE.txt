@@ -1,0 +1,39 @@
+AI USE DISCLOSURE — PROJECT 4 PART III
+Team: Jamaal Abdi and Rolando Medina
+
+AI tool: OpenAI Codex (Stage II integration, additions, supporting materials).
+Original Stage I disclosures identify OpenAI Codex for Jamaal's train and rock,
+and Google Gemini for Rolando's bench and damaged wall. Original disclosure
+texts and module headers are preserved; their review claims concern Stage I.
+
+Jamaal supplied the subway concept and both Stage I programs. He requested a
+combined Stage II meeting the rubric, with a simple appearance leaving room for
+Stage III, and a presentation video. For Part III, Codex added a textured route-map board, a textured platform clock,
+ and a textured emergency call pillar; generated procedural canvas textures;
+ enabled shadow mapping and enhanced lighting; added a synthesized rail-rumble
+ sound during train movement; and implemented B-key scene restoration. Codex
+ updated the one-minute camera tour and browser recording, and prepared supporting
+ documentation. The original Stage I and Stage II object modules are retained.
+
+Key requests (summarized):
+- Combine my train/rock half with my partner's bench/damaged-wall half for Stage II.
+- Meet the Part III requirements: three new objects, textures, shadows/lighting, animation sound, A-key start and B-key restoration.
+- Stage II is not the final product; do not make it look fully finished.
+- I need a video to show for the presentation.
+- Here is my partner's Part I ZIP; let's do it.
+
+This is substantial AI-assisted implementation. Neither student's review,
+independent testing, or understanding of the Stage II code is asserted here.
+Students must review, verify and understand the final program before adopting
+a syllabus statement that asserts those steps and full responsibility.
+Update this account if additional assistance or implementation changes occur.
+
+
+Part III implementation note: the train sound is synthesized in-browser using Web Audio; no external audio file is required. The procedural map, clock-face and brushed-metal textures are generated at runtime using canvas textures.
+
+Portfolio preparation: OpenAI Codex prepared the GitHub README and contribution
+summary, corrected outdated Stage II labels, added a screenshot export button,
+cloned the recording audio track to support repeated recordings, and flushed
+camera damping when restoring a preset view. The original authorship comments
+are preserved. Browser checks and media captures are documented separately;
+these do not assert either student's independent review or understanding.
